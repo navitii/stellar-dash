@@ -48,7 +48,7 @@ npm install
 Environment Variables:
 Create a .env file in the root directory:
 
-Fragmento de código
+Code Fragment
 VITE_NASA_KEY=your_nasa_api_key_here
 Start the development server:
 
