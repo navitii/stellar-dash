@@ -31,16 +31,6 @@ export default function NasaGallery() {
     );
   }
 
-  const getEmbedUrl = (url) => {
-    if (url.includes('youtube.com') || url.includes('youtu.be')) {
-      const videoId = url.split('v=')[1]?.split('&')[0] || url.split('/').pop();
-      return `https://www.youtube.com/embed/${videoId}?autoplay=1&mute=1&loop=1&playlist=${videoId}`;
-    }
-    return url;
-  };
-
-  console.log("Datos de la NASA API:", data);
-
   return (
     <motion.div 
       initial={{ opacity: 0, y: 20 }}
