@@ -10,7 +10,7 @@ export default function NasaArchive() {
   useEffect(() => {
     const fetchArchive = async () => {
       try {
-        const res = await fetch(`https://api.nasa.gov/planetary/apod?api_key=DEMO_KEY&count=9`);
+        const res = await fetch(`https://api.nasa.gov/planetary/apod?api_key=3TpRCJ8zsEzPIdfQxeMJ3Xl71gdfnytcUuymw2bd&count=9`);
         const data = await res.json();
         setItems(data);
       } catch (e) {

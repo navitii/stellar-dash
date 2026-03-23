@@ -48,7 +48,7 @@ export default function App() {
                         <h1 className="text-3xl font-bold">Consola de Operaciones</h1>
                       </motion.div>
 
-                      <div className="flex gap-4">
+                      <div className="mobile-date flex gap-4">
                         <div className="glass-panel px-4 py-2 flex items-center gap-2">
                           <div className="w-2 h-2 rounded-full bg-green-500 animate-pulse" />
                           <span className="text-xs font-mono uppercase">En Línea</span>

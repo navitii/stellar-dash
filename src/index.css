@@ -79,3 +79,9 @@ body {
   animation: glitch 0.3s cubic-bezier(.25,.46,.45,.94) both infinite;
   text-shadow: 2px 0 #ff00c1, -2px 0 #00fff9;
 }
+
+@media (max-width: 1024px) {
+  .mobile-date {
+      flex-direction: column;
+  }
+}
