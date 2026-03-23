@@ -48,7 +48,7 @@ npm install
 Environment Variables:
 Create a .env file in the root directory:
 
-Fragmento de código
+Code Fragment
 VITE_NASA_KEY=your_nasa_api_key_here
 Start the development server:
 
@@ -66,5 +66,9 @@ NasaArchive.jsx: Hybrid media rendering and modal management.
 IssTracker.jsx: Geospatial mapping and coordinate conversion.
 
 📸 Final Preview
+
+<img width="1860" height="902" alt="image" src="https://github.com/user-attachments/assets/8f527142-abb6-471b-9192-53b941670ffb" />
+<img width="1852" height="908" alt="image" src="https://github.com/user-attachments/assets/206f9413-d714-4845-bbf4-23d7bc8a1a6d" />
+<img width="1855" height="763" alt="image" src="https://github.com/user-attachments/assets/e819f200-3fc1-4f84-beed-28f497a69d09" />
 
 Developed with 🛸 by Andres Briceño
